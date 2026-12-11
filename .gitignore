@@ -1,0 +1,17 @@
+# Commercial IWAD - never commit
+doom2.wad
+
+# Mod files ship in the release zip (the pk3 is over GitHub's 100 MB limit)
+*.pk3
+ERADICATION_MAPSET*.wad
+
+# GZDoom source/build: clone it into gzdoom-master (see README)
+gzdoom-master/
+
+# Build output
+Builder.exe
+AliensEradication.exe
+*.zip
+*.tmp
+Launcher/obj/
+Launcher/dist/
